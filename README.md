@@ -1,7 +1,5 @@
 # EZ2Design · Escadas
 
-Detalhamento de escadas de concreto armado, com exportação para o AltoQi Eberick.
-
 ## [Baixar para Windows](https://github.com/gabrielmmac98/ez2design-releases/releases/latest/download/EZ2Design.exe)
 
 Funciona no Windows 10 e 11 e não precisa instalar: baixe, coloque em uma pasta sua e abra.
